@@ -377,6 +377,7 @@ export const FOOTER_LINKS = {
     { label: 'Contact Us', href: '/contact' },
     { label: 'Help Center', href: '/help' },
     { label: 'Register as Vendor', href: '/vendor-register' },
+    { label: 'Mobile App Prototype', href: '/mobile-app' },
   ],
   legal: [
     { label: 'Terms and Conditions', href: '/terms' },

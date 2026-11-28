@@ -17,6 +17,7 @@ import CartPage from './pages/Cart/Cart';
 import CheckoutPage from './pages/Checkout/Checkout';
 import AccountPage from './pages/Account/Account';
 import VendorRegisterPage from './pages/VendorRegister/VendorRegister';
+import MobileAppPage from './pages/MobileApp/MobileApp';
 import ContactPage from './pages/Contact/Contact';
 import AboutPage from './pages/About/About';
 import { PolicyPage } from './pages/Policy/Policy';
@@ -54,6 +55,7 @@ function AppRoutes() {
         <Route path="/login" element={<AccountPage defaultMode="signin" />} />
         <Route path="/register" element={<AccountPage defaultMode="signup" />} />
         <Route path="/vendor-register" element={<VendorRegisterPage />} />
+        <Route path="/mobile-app" element={<MobileAppPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/terms" element={<PolicyPage type="terms" />} />
